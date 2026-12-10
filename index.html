@@ -32,7 +32,7 @@
     <section class="hero" id="hook"><div class="content">
       <div class="eyebrow">NYC / A data story / Final version</div>
       <h1>Is NYC<br>Getting Too Loud?</h1>
-      <svg class="hero-wave" viewBox="0 0 440 65" aria-hidden="true"><path d="M0 33 H35 L47 20 L60 45 L75 8 L90 57 L105 24 L120 40 L135 14 L150 52 L165 30 L180 33 L195 5 L210 60 L225 18 L240 47 L255 25 L270 34 H440" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg><p class="lead">What NYC's noise complaints reveal about everyday life—and what the numbers can't tell us.</p>
+      <svg class="hero-wave" viewBox="0 0 440 65" aria-hidden="true"><path d="M0 33 H35 L47 20 L60 45 L75 8 L90 57 L105 24 L120 40 L135 14 L150 52 L165 30 L180 33 L195 5 L210 60 L225 18 L240 47 L255 25 L270 34 H440" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg><p class="lead">What NYC's noise complaints reveal about everyday life and what the numbers can't tell us.</p>
       <div class="statline"><span class="pill">311 public reports</span><span class="pill">Five boroughs</span><span class="pill">One noisy city</span></div>
       <a class="btn" href="#context">Explore the story <span aria-hidden="true">↓</span></a>
       <p class="interaction"><b>Interaction:</b> Click “Explore the story” or scroll down to begin.</p>
@@ -41,7 +41,7 @@
     <!-- Screen 2: Context -->
     <section id="context"><div class="content">
       <div class="eyebrow">01 / Context</div><h2>What exactly is a 311 noise complaint?</h2>
-      <p>NYC 311 records non-emergency reports about noise, including music, neighbors, vehicles and construction.</p>
+      <p>NYC 311 records nonemergency reports about noise, including music, neighbors, vehicles and construction.</p>
       <div class="two-col"><div class="info"><h3>What we can see</h3><p>Where residents reported noise and how complaint counts compare across boroughs.</p></div><div class="info"><h3>What we can't assume</h3><p>That the borough with the most complaints is automatically the loudest or the hardest place to live.</p></div></div>
       <p class="interaction"><b>Interaction:</b> Scroll to compare borough complaint totals.</p>
     </div></section>
@@ -51,15 +51,15 @@
       <div class="eyebrow">02 / Evidence I</div><h2>Which borough reports the most noise?</h2>
       <p>Compare the five boroughs in the project's existing working data snapshot.</p>
       <div class="chart-card">
-        <div class="chart-head"><div><p class="chart-title">Reported noise complaints by borough</p><p class="chart-subtitle">Working Phase 2 figures · Jan 2025–Oct 2026 (filters need verification)</p></div>
+        <div class="chart-head"><div><p class="chart-title">Reported noise complaints by borough</p><p class="chart-subtitle">Working Phase 2 figures · Jan 2025 to Oct 2026 (filters need verification)</p></div>
           <div class="switch" aria-label="Select chart display"><button id="totals" aria-pressed="true" type="button">Totals</button><button id="percent" aria-pressed="false" type="button">Percent of total</button></div>
         </div>
         <p class="fineprint">Choose Totals for counts or Percent of total for each borough’s share of all five boroughs. Neither view adjusts for population.</p><div id="bars" class="bars" role="group" aria-label="Noise complaint comparison chart"></div>
         <div class="takeaway" id="takeaway"><b>What stands out:</b> Brooklyn has the highest number of reports in this working snapshot, while Staten Island has the fewest. This compares total reports, not complaints per person.</div>
         <p id="chart-status" class="fineprint" aria-live="polite">Tip: Hover or focus on a bar to see its exact total.</p>
       <div class="map-layout"><div><svg viewBox="0 0 320 300" role="img" aria-label="Schematic borough map, not to scale"><path class="map-shape" data-borough="Bronx" tabindex="0" role="button" aria-label="Bronx" d="M165 12 L221 9 249 43 218 80 185 65 155 42Z"/><path class="map-shape" data-borough="Manhattan" tabindex="0" role="button" aria-label="Manhattan" d="M151 46 L172 63 124 158 105 145Z"/><path class="map-shape" data-borough="Queens" tabindex="0" role="button" aria-label="Queens" d="M182 83 L218 85 249 52 282 84 306 155 265 190 218 160 171 145Z"/><path class="map-shape" data-borough="Brooklyn" tabindex="0" role="button" aria-label="Brooklyn" d="M131 161 L170 150 217 165 258 195 223 241 172 251 124 219Z"/><path class="map-shape" data-borough="Staten Island" tabindex="0" role="button" aria-label="Staten Island" d="M48 211 L98 197 117 232 83 278 32 264Z"/><text class="map-label" x="184" y="42">Bronx</text><text class="map-label" x="112" y="109" transform="rotate(-63 112 109)">Manhattan</text><text class="map-label" x="224" y="132">Queens</text><text class="map-label" x="157" y="207">Brooklyn</text><text class="map-label" x="40" y="245">Staten Island</text></svg><p class="fineprint">Schematic borough map · not to scale</p></div><div><p class="chart-title">Explore a borough</p><div id="map-buttons" class="switch"></div><div class="map-detail" id="map-detail" aria-live="polite"></div></div></div></div>
-      <p class="fineprint"><b>Data note:</b> The original working snapshot is labeled January 2025–October 2026. Exact complaint-type filters and totals have not been verified. Shares use the sum of the five supplied borough totals; they are not per-resident rates or changes over time.</p>
-      <p class="fineprint">Source: <a href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9" target="_blank" rel="noopener noreferrer">NYC Open Data — 311 Service Requests</a></p>
+      <p class="fineprint"><b>Data note:</b> The original working snapshot is labeled January 2025 to October 2026. Exact complaint type filters and totals have not been verified. Shares use the sum of the five supplied borough totals; they are not rates per resident or changes over time.</p>
+      <p class="fineprint">Source: <a href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9" target="_blank" rel="noopener noreferrer">NYC Open Data: 311 Service Requests</a></p>
       <p class="interaction"><b>Interaction:</b> Hover or focus on the bars and switch between totals and percentages.</p>
     </div></section>
 
@@ -77,7 +77,7 @@
     <section class="lavender" id="turn"><div class="content"><div class="eyebrow">04 / The Turn</div>
       <h2>More complaints don't always mean more noise.</h2>
       <p class="lead">Population, reporting behavior, and access to 311 can affect complaint totals. Reports are not direct measurements of sound levels.</p>
-      <p>That changes the question: rather than simply asking which borough is loudest, we can ask whose experiences are being recorded—and whose might be missing.</p>
+      <p>That changes the question: rather than simply asking which borough is loudest, we can ask whose experiences are being recorded and whose might be missing.</p>
       <p class="interaction"><b>Interaction:</b> Scroll to the final question and the original data source.</p>
     </div></section>
 
@@ -88,7 +88,7 @@
       <a class="btn" href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9" target="_blank" rel="noopener noreferrer">Explore NYC 311 data <span aria-hidden="true">↗</span></a>
       <p class="interaction"><b>Interaction:</b> Click the button to visit the original NYC 311 dataset.</p>
     </div></section>
-    <section class="source-section lavender" id="sources"><div class="content"><div class="eyebrow">06 / References</div><h2>Sources and methodology</h2><p><a href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9">NYC Open Data — 311 Service Requests from 2020 to Present</a>.</p><p>Working figures retained from Version 2. Intended period: January 2025 through October 2026. Borough share = borough count divided by the sum of the five borough counts. Original filters and category counts require verification.</p></div></section>
+    <section class="source-section lavender" id="sources"><div class="content"><div class="eyebrow">06 / References</div><h2>Sources and methodology</h2><p><a href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9">NYC Open Data: 311 Service Requests from 2020 to Present</a>.</p><p>Working figures retained from Version 2. Intended period: January 2025 through October 2026. Borough share = borough count divided by the sum of the five borough counts. Original filters and category counts require verification.</p></div></section>
   </main>
   <footer class="footer">Information Visualization Final Project · Final version<br>Data source: <a href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9">NYC Open Data</a>. Working chart totals require source verification.</footer>
   <script>
